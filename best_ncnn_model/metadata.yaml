@@ -1,0 +1,20 @@
+description: Ultralytics best model trained on /content/drive/MyDrive/Tcc/meu_dataset/data.yaml
+author: Ultralytics
+date: '2025-10-01T17:29:50.520457'
+version: 8.3.200
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 1216
+- 1216
+names:
+  0: fase_1
+  1: fase_2
+  2: fase_3
+args:
+  batch: 1
+  half: false
+channels: 3
